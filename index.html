@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f0e8" />
+    <title>EGAY — Creative Developer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到頁首">EGAY<span>.</span></a>
+      <nav class="nav" aria-label="主要導覽">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-kicker reveal">
+          <span>Independent creative developer</span>
+          <span>Based in Taiwan</span>
+        </div>
+        <h1 id="hero-title" class="hero-title" aria-label="Designing useful digital things">
+          <span class="line reveal">Designing useful</span>
+          <span class="line reveal"><em>digital things.</em></span>
+        </h1>
+        <div class="hero-footer reveal">
+          <p>I create thoughtful identities and digital experiences with curiosity, clarity, and a little mischief.</p>
+          <a class="circle-link" href="#work" aria-label="瀏覽作品">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v16M5 13l7 7 7-7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <h2 id="work-title">Selected work</h2>
+          <span>(04)</span>
+        </div>
+
+        <div class="filters reveal" aria-label="作品篩選">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="brand">Brand</button>
+          <button class="filter" type="button" data-filter="digital">Digital</button>
+          <button class="filter" type="button" data-filter="motion">Motion</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-large reveal" data-category="brand">
+            <a href="#contact" class="project-image project-image-orange" aria-label="查看 Still Life 品牌專案">
+              <div class="still-life">
+                <span class="shape shape-one"></span>
+                <span class="shape shape-two"></span>
+                <span class="shape shape-three"></span>
+                <span class="still-text">STILL<br />LIFE</span>
+              </div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-meta">
+              <h3>Still Life</h3>
+              <p>Brand identity / 2025</p>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="digital">
+            <a href="#contact" class="project-image project-image-blue" aria-label="查看 Monos 音樂平台專案">
+              <div class="phone-card">
+                <span class="phone-top">MONOS—01</span>
+                <div class="album-art">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="player-line"><i></i></div>
+              </div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-meta">
+              <h3>Monos</h3>
+              <p>Digital platform / 2025</p>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="motion">
+            <a href="#contact" class="project-image project-image-green" aria-label="查看 Afterglow 動態專案">
+              <div class="afterglow">
+                <span>AFTER</span>
+                <span>GLOW</span>
+              </div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-meta">
+              <h3>Afterglow</h3>
+              <p>Motion identity / 2024</p>
+            </div>
+          </article>
+
+          <article class="project project-wide reveal" data-category="digital brand">
+            <a href="#contact" class="project-image project-image-cream" aria-label="查看 Common Ground 編輯專案">
+              <div class="editorial">
+                <span class="issue">Issue № 03</span>
+                <strong>COMMON</strong>
+                <strong>GROUND</strong>
+                <span class="editorial-dot"></span>
+              </div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-meta">
+              <h3>Common Ground</h3>
+              <p>Editorial / Digital / 2024</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <p class="about-label reveal">/ About</p>
+        <div class="about-copy reveal">
+          <h2 id="about-title">Small team energy.<br />Big idea <em>thinking.</em></h2>
+          <p>I partner with people and brands to turn unclear questions into memorable experiences. From first sketch to final launch, strategy and craft stay close.</p>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <p class="contact-kicker reveal">Have a project in mind?</p>
+        <h2 id="contact-title" class="reveal">Let’s make it<br /><em>happen.</em></h2>
+        <a class="contact-link reveal" href="mailto:hello@egay.design">
+          hello@egay.design
+          <span>↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 EGAY</span>
+      <div>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Behance">Behance</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
